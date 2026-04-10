@@ -1,0 +1,12 @@
+# Ignore everything
+*
+
+# Allow test-app and its contents
+!test-app/
+!test-app/**
+
+# Ignore node_modules everywhere
+**/node_modules/
+
+# Allow root gitignore
+!.gitignore
